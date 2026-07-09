@@ -1,0 +1,20 @@
+# Core data science
+pandas==2.3.3
+numpy==2.2.6
+scikit-learn==1.7.2
+
+# Visualisation
+matplotlib==3.10.7
+seaborn==0.13.2
+
+# Model persistence
+joblib==1.5.2
+
+# Web application
+streamlit==1.54.0
+
+# Notebook (optional — for running End_to_End_Project.ipynb locally)
+jupyter==1.1.1
+
+# Dataset download (optional — only needed to re-download the dataset)
+kagglehub==0.3.13
